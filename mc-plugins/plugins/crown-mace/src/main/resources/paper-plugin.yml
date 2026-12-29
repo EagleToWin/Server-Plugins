@@ -1,0 +1,4 @@
+name: CrownMace
+version: '1.0.0'
+main: dev.example.crown.CrownPlugin
+api-version: '26.2'

@@ -1,0 +1,69 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:horse": 6,
+      "minecraft:skeleton": 4,
+      "minecraft:creeper": 5,
+      "minecraft:iron_golem": 1,
+      "minecraft:pig": 2,
+      "minecraft:goat": 1,
+      "minecraft:sheep": 13,
+      "minecraft:cow": 4,
+      "minecraft:villager": 1,
+      "minecraft:spider": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:string": 1,
+      "minecraft:mace": 7,
+      "minecraft:white_wool": 2,
+      "minecraft:black_wool": 1,
+      "minecraft:mutton": 5,
+      "minecraft:leather": 1,
+      "minecraft:bone": 2,
+      "minecraft:arrow": 1,
+      "minecraft:gunpowder": 3,
+      "minecraft:beef": 4
+    },
+    "minecraft:dropped": {
+      "minecraft:arrow": 1,
+      "minecraft:mace": 7,
+      "minecraft:gunpowder": 3,
+      "minecraft:string": 1,
+      "minecraft:mutton": 5,
+      "minecraft:bone": 2,
+      "minecraft:white_wool": 2,
+      "minecraft:black_wool": 1
+    },
+    "minecraft:used": {
+      "minecraft:stone": 2,
+      "minecraft:grass_block": 3,
+      "minecraft:diamond_helmet": 1,
+      "minecraft:wind_charge": 53,
+      "minecraft:diamond_leggings": 1,
+      "minecraft:dirt": 2,
+      "minecraft:mace": 52,
+      "minecraft:golden_carrot": 6,
+      "minecraft:diamond_chestplate": 1,
+      "minecraft:diamond_boots": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 32665,
+      "minecraft:walk_one_cm": 18593,
+      "minecraft:leave_game": 10,
+      "minecraft:mob_kills": 39,
+      "minecraft:damage_taken": 430,
+      "minecraft:play_time": 32665,
+      "minecraft:damage_dealt": 6632,
+      "minecraft:jump": 528,
+      "minecraft:time_since_death": 32665,
+      "minecraft:drop": 22,
+      "minecraft:sprint_one_cm": 52950,
+      "minecraft:fall_one_cm": 41843,
+      "minecraft:total_world_time": 32665,
+      "minecraft:fly_one_cm": 260086,
+      "minecraft:crouch_one_cm": 5,
+      "minecraft:sneak_time": 47
+    }
+  },
+  "DataVersion": 4903
+}
